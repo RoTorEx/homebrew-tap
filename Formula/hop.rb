@@ -5,23 +5,23 @@ class Hop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RoTorEx/hop/releases/download/v0.9.1/hop-macos-aarch64.tar.gz"
-      sha256 "291d3b7a5bab3493a07b4ad10619842cf4e85feffda60e7d7c81db8792085aa3"
+      url "https://github.com/RoTorEx/hop/releases/download/v0.9.2/hop-macos-aarch64.tar.gz"
+      sha256 "63abb3b2e54f0ddeea14dd0809a9f993f5bc16671885aa6a0f9b26d78cc87f11"
     end
     on_intel do
-      url "https://github.com/RoTorEx/hop/releases/download/v0.9.1/hop-macos-x86_64.tar.gz"
-      sha256 "49e44d6cbdce5b163e7ea7d8aaf5306e19fcbc37768f669ed5ac3852e118218b"
+      url "https://github.com/RoTorEx/hop/releases/download/v0.9.2/hop-macos-x86_64.tar.gz"
+      sha256 "0a1ba726559fd255bdbc24133d5a85964d09e7f9cf5139f33645255ff91ef131"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/RoTorEx/hop/releases/download/v0.9.1/hop-linux-aarch64.tar.gz"
-      sha256 "f464a947dd386267d7dede7105a22248c77e9cff9ef4722fb78ed942336e2587"
+      url "https://github.com/RoTorEx/hop/releases/download/v0.9.2/hop-linux-aarch64.tar.gz"
+      sha256 "14e752819c61d49e631e5e446b320b9db7ef7ffe6ad565323ecf0b9681eab478"
     end
     on_intel do
-      url "https://github.com/RoTorEx/hop/releases/download/v0.9.1/hop-linux-x86_64.tar.gz"
-      sha256 "19781baa8ca996d6f2a216849648a5eb35c6dcb1fa1741a08a8addc44b9610de"
+      url "https://github.com/RoTorEx/hop/releases/download/v0.9.2/hop-linux-x86_64.tar.gz"
+      sha256 "53799b79b79cc6223ad5662012cd524e17c67c0748000904940a7a764fcabafe"
     end
   end
 
