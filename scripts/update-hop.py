@@ -21,6 +21,7 @@ PLATFORMS = {
 TEMPLATE = '''class Hop < Formula
   desc "Jump to registered project directories from bash, zsh or PowerShell"
   homepage "https://github.com/{repository}"
+  license "MIT"
 
   on_macos do
     on_arm do
