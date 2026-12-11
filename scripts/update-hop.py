@@ -21,7 +21,6 @@ PLATFORMS = {
 TEMPLATE = '''class Hop < Formula
   desc "Jump to registered project directories from bash, zsh or PowerShell"
   homepage "https://github.com/{repository}"
-  version "{version}"
 
   on_macos do
     on_arm do
@@ -90,7 +89,7 @@ def main():
     if not re.fullmatch(r"v\d+\.\d+\.\d+", tag):
         sys.exit(f"Unexpected release tag {tag}")
     assets = {asset["name"]: asset for asset in release["assets"]}
-    fields = {"repository": REPOSITORY, "version": tag.removeprefix("v")}
+    fields = {"repository": REPOSITORY}
     for (system, cpu), name in PLATFORMS.items():
         if name not in assets:
             sys.exit(f"{tag} has no {name}")

@@ -1,7 +1,6 @@
 class Hop < Formula
   desc "Jump to registered project directories from bash, zsh or PowerShell"
   homepage "https://github.com/RoTorEx/hop"
-  version "0.9.0"
 
   on_macos do
     on_arm do
