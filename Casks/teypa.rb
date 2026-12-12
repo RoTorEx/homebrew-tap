@@ -1,16 +1,16 @@
 cask "teypa" do
-  version "0.9.0"
-  sha256 "93fc8032f9df0a003045f978ad4fa68a3d750dd1e2fdb7bda94aa0bc53108a46"
+  version "0.10.0"
+  sha256 "6ba6c76f20d5821d6d153ce0508556becf133f351d7c97173ae699ce91b81aa0"
 
   url "https://downloads.42nd-floor.com/releases/#{version}/Teypa-#{version}.dmg"
   name "Teypa"
   desc "Local-first dual-channel call recorder, CLI, and MCP server"
   homepage "https://teypa.42nd-floor.com/"
 
-  # Add `auto_updates true` only once the app ships a working updater (Sparkle appcast);
-  # until then it would make `brew upgrade` skip new releases.
+  # Bulk upgrades normally skip this cask. Users can update in the app or explicitly through Homebrew.
+  auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :ventura
 
   app "Teypa.app"
   binary "#{appdir}/Teypa.app/Contents/MacOS/teypa"
