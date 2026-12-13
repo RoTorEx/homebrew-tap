@@ -4,7 +4,7 @@ cask "teypa" do
 
   url "https://downloads.teypa.com/releases/#{version}/Teypa-#{version}.dmg"
   name "Teypa"
-  desc "Local-first dual-channel call recorder, CLI, and MCP server"
+  desc "Records both sides of calls and transcribes them locally with your model"
   homepage "https://teypa.com/"
 
   # Bulk upgrades normally skip this cask. Users can update in the app or explicitly through Homebrew.

@@ -6,7 +6,7 @@ brew install --cask RoTorEx/tap/teypa
 
 | Cask | App |
 | --- | --- |
-| `teypa` | Teypa: local-first macOS call recorder, CLI and MCP server (macOS 13+, Apple Silicon) |
+| `teypa` | Teypa: records both sides of every call (your mic and the call audio, separate channels) and transcribes it on your Mac with the model you choose: local Parakeet or Whisper, Apple Speech or MacWhisper. Exports TXT, Markdown, HTML, SRT, WebVTT, CSV and JSON. CLI and MCP server. [teypa.com](https://teypa.com) (macOS 13+, Apple Silicon) |
 
 Casks are updated by the app's release pipeline. Every download is a notarized DMG
 verified by its SHA-256.
