@@ -1,11 +1,11 @@
 cask "teypa" do
-  version "0.10.0"
-  sha256 "6ba6c76f20d5821d6d153ce0508556becf133f351d7c97173ae699ce91b81aa0"
+  version "0.10.1"
+  sha256 "8f9b54c5672099d96991abf055c671f8f7d711a57dd97a3cc4c4440042952470"
 
-  url "https://downloads.42nd-floor.com/releases/#{version}/Teypa-#{version}.dmg"
+  url "https://downloads.teypa.com/releases/#{version}/Teypa-#{version}.dmg"
   name "Teypa"
   desc "Local-first dual-channel call recorder, CLI, and MCP server"
-  homepage "https://teypa.42nd-floor.com/"
+  homepage "https://teypa.com/"
 
   # Bulk upgrades normally skip this cask. Users can update in the app or explicitly through Homebrew.
   auto_updates true
