@@ -1,6 +1,6 @@
 cask "teypa" do
-  version "0.12.5"
-  sha256 "150a85e9d198e4b07b8df28c7f3c7eacc84b08d6a5d996d3485f9a4f3135d544"
+  version "0.12.6"
+  sha256 "224b5d10401feca3ff80798dd753fec65dbf434389322e630167a2c45d4f5836"
 
   url "https://downloads.teypa.com/releases/#{version}/Teypa-#{version}.dmg"
   name "Teypa"
